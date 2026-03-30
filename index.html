@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ Thống Ôn Tập Hán Cổ</title>
+    <style>
+        :root {
+            --primary-color: #8e44ad;
+            --secondary-color: #9b59b6;
+            --bg-color: #fdfbf7;
+            --text-color: #2c3e50;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Phần Header */
+        header {
+            text-align: center;
+            padding: 50px 20px 30px;
+            width: 100%;
+            background: linear-gradient(135deg, #fdfbf7 0%, #f4f1ea 100%);
+            border-bottom: 2px solid rgba(142, 68, 173, 0.2);
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 2.8em;
+            margin: 0 0 10px 0;
+            font-family: "Kaiti", "PMingLiU", serif;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        p.subtitle {
+            font-size: 1.2em;
+            color: #7f8c8d;
+            margin: 0;
+        }
+
+        /* Phần Lưới Menu */
+        .nav-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            width: 100%;
+            max-width: 900px;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+
+        /* Thẻ Menu */
+        .nav-card {
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            text-decoration: none;
+            color: var(--text-color);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-bottom: 5px solid transparent;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(142, 68, 173, 0.15);
+            border-bottom: 5px solid var(--primary-color);
+        }
+
+        .nav-icon {
+            font-size: 3.5em;
+            margin-bottom: 15px;
+        }
+
+        .nav-title {
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+
+        .nav-desc {
+            font-size: 0.95em;
+            color: #7f8c8d;
+            line-height: 1.5;
+        }
+
+        /* Màu riêng cho từng thẻ khi hover */
+        .card-1:hover { border-bottom-color: #e74c3c; }
+        .card-1 .nav-title { color: #e74c3c; }
+        
+        .card-2:hover { border-bottom-color: #2980b9; }
+        .card-2 .nav-title { color: #2980b9; }
+
+        .card-3:hover { border-bottom-color: #27ae60; }
+        .card-3 .nav-title { color: #27ae60; }
+
+        .card-4:hover { border-bottom-color: #f39c12; }
+        .card-4 .nav-title { color: #f39c12; }
+
+        /* Footer */
+        footer {
+            margin-top: auto;
+            padding: 30px 20px;
+            text-align: center;
+            color: #95a5a6;
+            font-size: 0.9em;
+        }
+        
+        /* Reponsive cho điện thoại */
+        @media (max-width: 600px) {
+            h1 { font-size: 2em; }
+            .nav-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Hệ Thống Ôn Tập Hán Cổ</h1>
+        <p class="subtitle">Trang tổng hợp kiến thức và trắc nghiệm</p>
+    </header>
+
+    <div class="nav-container">
+        <a href="https://lelevietnam99.github.io/tuvung-cuoiki3-hanco/" class="nav-card card-1">
+            <div class="nav-icon">🎴</div>
+            <div class="nav-title">Từ Vựng</div>
+            <div class="nav-desc">Ôn tập 100 từ vựng Hán Cổ kèm giải nghĩa, chiết tự và tính năng vẽ bút thuận.</div>
+        </a>
+
+        <a href="https://lelevietnam99.github.io/nguphap-cuoiki3-hanco/" class="nav-card card-2">
+            <div class="nav-icon">📚</div>
+            <div class="nav-title">Ngữ Pháp</div>
+            <div class="nav-desc">Làm trắc nghiệm 100 câu ngữ pháp Hán Cổ, giải thích chi tiết cấu trúc từng câu.</div>
+        </a>
+
+        <a href="https://lelevietnam99.github.io/dichhanviet-cuoiki3-hanco/" class="nav-card card-3">
+            <div class="nav-icon">🔄</div>
+            <div class="nav-title">Hán sang Việt</div>
+            <div class="nav-desc">Luyện dịch các đoạn văn, câu kinh từ chữ Hán Cổ sang nghĩa tiếng Việt.</div>
+        </a>
+
+        <a href="https://lelevietnam99.github.io/dichviethan-cuoiki3-hanco/" class="nav-card card-4">
+            <div class="nav-icon">✍️</div>
+            <div class="nav-title">Việt sang Hán</div>
+            <div class="nav-desc">Thử thách chuyển ngữ từ tiếng Việt ngược lại sang câu văn Hán Cổ chuẩn xác.</div>
+        </a>
+    </div>
+
+    <footer>
+        <p>Chúc bạn tinh tấn tu học và đạt kết quả cao trong kỳ thi!</p>
+    </footer>
+
+</body>
+</html>
